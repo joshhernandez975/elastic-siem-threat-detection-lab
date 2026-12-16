@@ -7,6 +7,16 @@ Designed and deployed a self-hosted cybersecurity monitoring environment to deve
 
 The project demonstrates the complete lifecycle of an authentication-based security detection, from data ingestion and normalization to alert generation, investigation, validation, and closure.
 
+## Project Documentation
+
+| Documentation | Description |
+|---|---|
+| [Lab Architecture](architecture/lab-architecture.md) | Infrastructure and security data flow |
+| [Technical Implementation](setup/technical-implementation.md) | Deployment, log collection, normalization, and troubleshooting |
+| [Detection Engineering](detection-rules/linux-sudo-brute-force.md) | Custom detection logic, MITRE ATT&CK mapping, and validation |
+| [SOC Investigation Report](investigations/INC-001-sudo-brute-force.md) | Alert triage, investigation, classification, and response recommendations |
+
+
 **Author:** Joshua Hernandez  
 **Certification:** CompTIA Security+  
 **Project completed:** December 2026
