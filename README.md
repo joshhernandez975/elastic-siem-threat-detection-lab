@@ -100,6 +100,8 @@ Created a custom six-panel dashboard displaying:
 - Simulated events
 - Security activity over time
 - Authentication failures by hostname
+  
+ ![SOC Monitoring Dashboard](SOC-Dashboard.webp)
 
 ### Final Lab Metrics
 
