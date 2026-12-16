@@ -76,3 +76,7 @@ The alert was closed following validation.
 - Failed authentication does not necessarily indicate compromise.
 - Correlating events by hostname, user ID, and timestamp helps establish incident scope.
 - Positive and negative control testing improves confidence in detection logic.
+
+## Detection Evidence
+
+![Elastic Security Detection Alert](../../sudo-brute-force-alert.webp.webp)
