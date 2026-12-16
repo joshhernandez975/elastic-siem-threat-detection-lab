@@ -79,4 +79,4 @@ The alert was closed following validation.
 
 ## Detection Evidence
 
-![Elastic Security Detection Alert](../../sudo-brute-force-alert.webp.webp)
+![Elastic Security Detection Alert](/sudo-brute-force-alert.webp.webp)
